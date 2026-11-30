@@ -897,7 +897,7 @@ struct Args {
     boxes: bool,
 
     /// Number of dimensions to cut by
-    #[arg(short, long, default_value("0"))]
+    #[arg(long, default_value("0"))]
     section: usize,
 
     /// Preferences file
